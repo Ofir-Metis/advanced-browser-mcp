@@ -1,0 +1,16 @@
+"""Visual Intelligence module for Advanced Browser MCP.
+
+This module provides AI-powered visual testing capabilities including:
+- Smart visual regression testing
+- Computer vision element recognition  
+- Layout shift detection
+- Self-healing baseline management
+"""
+
+from .comparator import ScreenshotComparator, ComparisonConfig, ComparisonResult
+
+__all__ = [
+    "ScreenshotComparator", 
+    "ComparisonConfig",
+    "ComparisonResult"
+]
