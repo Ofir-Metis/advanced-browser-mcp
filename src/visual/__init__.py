@@ -8,9 +8,14 @@ This module provides AI-powered visual testing capabilities including:
 """
 
 from .comparator import ScreenshotComparator, ComparisonConfig, ComparisonResult
+from .layout_shift import LayoutShiftDetector, LayoutShiftConfig, LayoutShiftResult, LayoutShiftElement
 
 __all__ = [
     "ScreenshotComparator", 
     "ComparisonConfig",
-    "ComparisonResult"
+    "ComparisonResult",
+    "LayoutShiftDetector",
+    "LayoutShiftConfig", 
+    "LayoutShiftResult",
+    "LayoutShiftElement"
 ]
