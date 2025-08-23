@@ -9,6 +9,7 @@ This module provides AI-powered visual testing capabilities including:
 
 from .comparator import ScreenshotComparator, ComparisonConfig, ComparisonResult
 from .layout_shift import LayoutShiftDetector, LayoutShiftConfig, LayoutShiftResult, LayoutShiftElement
+from .element_recognition import ElementRecognizer, RecognitionConfig, RecognitionResult, RecognizedElement
 
 __all__ = [
     "ScreenshotComparator", 
@@ -17,5 +18,9 @@ __all__ = [
     "LayoutShiftDetector",
     "LayoutShiftConfig", 
     "LayoutShiftResult",
-    "LayoutShiftElement"
+    "LayoutShiftElement",
+    "ElementRecognizer",
+    "RecognitionConfig",
+    "RecognitionResult", 
+    "RecognizedElement"
 ]
