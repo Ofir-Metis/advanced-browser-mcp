@@ -245,10 +245,11 @@ class ElementRecognizer:
         # First, find markers using local maxima
         distance = filters.rank.gradient(rgb2gray(image), np.ones((3, 3)))
         local_maxima_coords = feature.peak_local_max(
-            distance, min_distance=20, threshold_abs=0.3, indices=True
+            distance, min_distance=20, threshold_abs=0.3
         )
         local_maxima = np.zeros_like(distance, dtype=bool)
-        local_maxima[local_maxima_coords] = True
+        if len(local_maxima_coords) > 0:
+            local_maxima[tuple(local_maxima_coords.T)] = True
         markers = measure.label(local_maxima)
         
         # Apply watershed
